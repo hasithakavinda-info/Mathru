@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff839c;
+  --color-secondary: #fdb0bf;
+}
+
+.rdp-day_selected {
+  background-color: #ff839c !important;
+  color: white !important;
+}
+
+/* Apply these if you want better control over appearance */
+.react-calendar__navigation {
+  @apply flex items-center justify-between mb-2 text-primary font-semibold;
+}
+
+.react-calendar__navigation button {
+  @apply text-xl hover:bg-pink-50 p-2 rounded transition;
+}
+
+.react-calendar__month-view__weekdays {
+  @apply text-primary uppercase text-xs font-semibold border-b pb-1;
+}
+
+.react-calendar__tile {
+  @apply py-2 transition;
+}
+
+.react-calendar__tile--active {
+  @apply bg-primary text-white rounded-full font-bold;
+}
